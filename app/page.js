@@ -1,7 +1,6 @@
 "use client";
 
 import GoogleReviews from "../components/GoogleReviews";
-import HolidayBanner from "../components/HolidayBanner";
 import ScrollStory from '../components/ScrollStory';
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
@@ -381,7 +380,6 @@ export default function Home() {
         <p className="mt-3 text-sm text-zinc-600 font-semibold text-center md:text-left">Usually a reply within the hour, 8am–8pm, Mon–Sat. No call center, no spam.</p>
       </section>
 
-<HolidayBanner />
 
       {/* ─── HOW IT WORKS ─── */}
       <section className="bg-[#efe3d4]/60">

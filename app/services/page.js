@@ -7,7 +7,7 @@ import CtaBand from "../components/CtaBand";
 export const metadata = {
   title: "Handyman Services & Prices",
   description:
-    "Insured handyman in Huntington Beach & Orange County: electrical, plumbing, TV mounting, furniture assembly, smart home, appliance repair and holiday lights. Clear starting prices, $90/hr.",
+    "Insured handyman in Huntington Beach & Orange County: electrical, plumbing, TV mounting, furniture assembly, smart home and appliance repair. Clear starting prices, $90/hr.",
   alternates: { canonical: "/services" },
 };
 
