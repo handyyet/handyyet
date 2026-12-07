@@ -9,6 +9,7 @@ import BookingCalendar from "./components/BookingCalendar";
 import ScrollReveal from "./components/ScrollReveal";
 import ServicesShowcase from '../components/ServicesShowcase';
 import TrustBar from "./components/TrustBar";
+import HeroBeforeAfter from "./components/HeroBeforeAfter";
 
 import { useRef, useState, useEffect } from "react";
 import { services, reviews, pricing } from "../lib/services";
@@ -346,20 +347,7 @@ export default function Home() {
             </dl>
           </div>
 
-          <div className="anim-scale-in grid grid-cols-2 gap-3 md:gap-4" style={{ animationDelay: "120ms" }}>
-            <figure className="relative row-span-2 rounded-[28px] overflow-hidden border-2 border-[#c8763a] min-h-[340px] md:min-h-[480px]">
-              <img src="/reel/story-fountain-after.jpg" alt="Resurfaced backyard fountain pool in bright blue" className="absolute inset-0 w-full h-full object-cover" />
-              <figcaption className="absolute left-3 bottom-3 bg-white rounded-full px-3 py-1.5 text-xs md:text-sm font-black">Fountain resurfacing</figcaption>
-            </figure>
-            <figure className="relative rounded-[22px] overflow-hidden min-h-[160px] md:min-h-[232px]">
-              <img src="/reel/story-mirror-after.jpg" alt="Backlit LED mirror over a bathroom vanity" className="absolute inset-0 w-full h-full object-cover" />
-              <figcaption className="absolute left-3 bottom-3 bg-white rounded-full px-3 py-1.5 text-xs font-black">LED mirror</figcaption>
-            </figure>
-            <figure className="relative rounded-[22px] overflow-hidden min-h-[160px] md:min-h-[232px]">
-              <img src="/reel/story-lights-after.jpg" alt="Living room with new slim recessed lights" className="absolute inset-0 w-full h-full object-cover" />
-              <figcaption className="absolute left-3 bottom-3 bg-white rounded-full px-3 py-1.5 text-xs font-black">Recessed lights</figcaption>
-            </figure>
-          </div>
+          <HeroBeforeAfter />
         </div>
       </section>
 
