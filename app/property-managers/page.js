@@ -52,7 +52,7 @@ const report = [
 const pairs = [
   { t: "Track light rewired · luxury retail store", b: "/jobs/store-before.jpg", a: "/jobs/store-after.jpg" },
   { t: "Hidden cord · store window", b: "/jobs/store-close-before.jpg", a: "/jobs/store-close-after.jpg" },
-  { t: "Sensor faucet · office restroom", b: "/jobs/sensor-before.jpg", a: "/jobs/sensor-after.jpg" },
+  { t: "Loose sink re-secured · office restroom", b: "/jobs/sensor-before.jpg", a: "/jobs/sensor-after.jpg" },
   { t: "Roller shade · medical office", b: "/jobs/shade-before.jpg", a: "/jobs/shade-after.jpg" },
   { t: "Reception pendant · med spa", b: "/jobs/reception-before.jpg", a: "/jobs/reception-after.jpg" },
   { t: "CO alarm added · townhouse", b: "/jobs/stairs-before.jpg", a: "/jobs/stairs-after.jpg" },

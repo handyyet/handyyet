@@ -20,7 +20,7 @@ const projects = [
   { img: "/images/work-toilet-kohler.jpg", title: "Toilet Replacement", text: "Old toilet out, new Kohler in with a fresh wax seal and supply line." },
   { img: "/images/work-tv-soundbar.jpg", title: "TV + Soundbar Mount", text: "Mount positions marked, TV and soundbar hung level over the console." },
   { img: "/images/work-tv-cord-cover.jpg", title: "TV Mount + Cord Cover", text: "TV and soundbar mounted, wires run down a paintable cord cover." },
-  { img: "/images/work-sensor-faucet.jpg", title: "Sensor Faucet · Office", text: "Out-of-order sensor faucet in an office restroom brought back to work." },
+  { img: "/images/work-sensor-faucet.jpg", title: "Loose Sink Re-secured · Office", text: "Undermount sink that had come loose fully re-mounted to the countertop." },
   { img: "/images/work-roller-shade.jpg", title: "Roller Shade · Medical Office", text: "Old vertical blinds replaced with a full-width roller shade." },
   { img: "/images/work-reception-pendant.jpg", title: "Reception Pendant · Med Spa", text: "Ring pendant hung in the ceiling recess over the reception desk." },
   { img: "/images/work-accent-spotlight.jpg", title: "Accent Spotlight · Office", text: "Ceiling spotlight added to light a display tree in the waiting area." },
