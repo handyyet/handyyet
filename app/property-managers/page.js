@@ -58,8 +58,6 @@ const pairs = [
   { t: "CO alarm added · townhouse", b: "/jobs/stairs-before.jpg", a: "/jobs/stairs-after.jpg" },
   { t: "Hand sink to vanity · office", b: "/jobs/sinkA-before.jpg", a: "/jobs/sinkA-after.jpg" },
   { t: "Garage remote programmed", b: "/jobs/garage-opener.jpg", a: "/jobs/garage-remote.jpg", l: ["Opener", "New remote"] },
-  { t: "Toilet replacement · rental", b: "/jobs/toilet-before.jpg", a: "/jobs/toilet-after.jpg" },
-  { t: "Door sweep · entry doors", b: "/jobs/door-before.jpg", a: "/jobs/door-after.jpg" },
 ];
 
 const lines = [
@@ -138,10 +136,6 @@ export default function PropertyManagersPage() {
                 <li key={t} className="flex gap-2"><span className="text-[#b4662f]">✓</span>{t}</li>
               ))}
             </ul>
-            <figure className="mt-8 rounded-[24px] overflow-hidden bg-white border border-[#ead9c6] shadow-sm">
-              <img src="/images/work-store-track-light.jpg" alt="Luxury retail storefront track light before and after" loading="lazy" className="w-full" />
-              <figcaption className="px-5 py-3 text-sm font-bold text-zinc-700">Recent store job: window spotlight rewired, dangling cable hidden.</figcaption>
-            </figure>
             <a href={WO_MAIL} className={`${PRIMARY} mt-8 inline-block px-8 py-4 rounded-full font-black text-lg`}>Send a store work order</a>
           </div>
           <div className="relative h-full min-h-[360px] flex items-end justify-center pt-8">
