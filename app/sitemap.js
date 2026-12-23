@@ -20,6 +20,7 @@ export default function sitemap() {
     { url: `${baseUrl}/pricing`, priority: 0.8, changeFrequency: "monthly" },
     { url: `${baseUrl}/reviews`, priority: 0.7, changeFrequency: "weekly" },
     { url: `${baseUrl}/work`, priority: 0.7, changeFrequency: "weekly" },
+    { url: `${baseUrl}/property-managers`, priority: 0.9, changeFrequency: "monthly" },
   ];
 
   const servicePages = services.map((slug) => ({

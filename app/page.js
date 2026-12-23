@@ -12,7 +12,7 @@ import TrustBar from "./components/TrustBar";
 import HeroBeforeAfter from "./components/HeroBeforeAfter";
 
 import { useRef, useState, useEffect } from "react";
-import { services, reviews, pricing } from "../lib/services";
+import { services, reviews, pricing, TASKRABBIT_URL } from "../lib/services";
 
 // Premium outline treatment — replaces flat black/orange fills
 const BTN_OUTLINE =
@@ -336,8 +336,8 @@ export default function Home() {
               <a href="#quote" className={`${BTN_PRIMARY} px-8 py-5 rounded-full font-black text-lg text-center`}>Send photos, get a quote</a>
               <a href="tel:+19498283959" className={`${BTN_OUTLINE} px-8 py-5 rounded-full font-black text-lg text-center`}>Call (949) 828-3959</a>
             </div>
-            <dl className="anim-fade-up mt-9 grid grid-cols-3 gap-4 max-w-lg" style={{ animationDelay: "320ms" }}>
-              {[["220+", "five-star reviews"], ["$90/hr", "clear hourly rate"], ["8+ yrs", "repair experience"]].map(([v, l]) => (
+            <dl className="anim-fade-up mt-9 grid grid-cols-2 gap-4 max-w-sm" style={{ animationDelay: "320ms" }}>
+              {[["220+", "five-star reviews"], ["$90/hr", "clear hourly rate"]].map(([v, l]) => (
                 <div key={l}>
                   <dt className="sr-only">{l}</dt>
                   <dd className="text-2xl md:text-3xl font-black tracking-tight">{v}</dd>
@@ -402,18 +402,18 @@ export default function Home() {
         </div>
         <div className="grid md:grid-cols-3 gap-5">
           {[
-            { img: "/images/work-undermount-sink.jpg", title: "Bathroom Sink Replacement", text: "Replaced a cracked undermount sink under a marble top and reconnected the drain." },
-            { img: "/images/work-bathroom-vinyl-floor.jpg", title: "Bathroom Vinyl Flooring", text: "Pulled the old carpet and installed waterproof vinyl plank flooring." },
-            { img: "/images/work-metal-door-awning.jpg", title: "Metal Door Awning", text: "Standing-seam metal awning on steel brackets over the front entry." },
-            { img: "/images/work-ceiling-fan-replacement.jpg", title: "Ceiling Fan Replacement", text: "Swapped a dead 6-blade fan for a modern 3-blade wood fan with remote." },
-            { img: "/images/work-exterior-sconce.jpg", title: "Exterior Sconce Repair", text: "Traced the dead circuit, fixed the wiring and remounted the outdoor wall sconce." },
-            { img: "/images/work-nest-thermostat.jpg", title: "Nest Thermostat Install", text: "Wired and set up a Google Nest thermostat with a clean trim plate." },
+            { img: "/jobs/sill-after.jpg", title: "Window Sill Rot Repair", text: "Repaired the rotted sill corner, then primed and painted it to match." },
+            { img: "/jobs/hosebib-after.jpg", title: "Hose Bib Replacement", text: "Swapped a leaking, corroded outdoor spigot for a new brass hose bib." },
+            { img: "/jobs/stairs-after.jpg", title: "Smoke & CO Alarms", text: "Replaced expired alarms, added a CO alarm and dated every unit for the next inspection." },
+            { img: "/jobs/reception-after.jpg", title: "Office Lighting", text: "Ring pendant and accent lighting installed over a med spa reception desk." },
+            { img: "/jobs/ro-after.jpg", title: "Filtered Water Faucet", text: "Replaced a worn drinking-water faucet on a marble countertop." },
+            { img: "/jobs/wall-after.jpg", title: "Drywall & Baseboard Repair", text: "Fixed cracked drywall under a window and painted it to match." },
           ].map((item, i) => (
             <div key={item.img} data-reveal data-scale style={{ transitionDelay: `${i * 80}ms` }}
               className="bg-white rounded-[32px] overflow-hidden border border-[#ead9c6] shadow-sm hover:shadow-2xl hover:-translate-y-2 transition duration-500 h-full group">
               <div className="overflow-hidden">
                 <img src={item.img} alt={item.title} loading="lazy"
-                  className="w-full aspect-[1360/1010] object-cover bg-zinc-200 group-hover:scale-105 transition duration-700" />
+                  className="w-full aspect-[4/5] object-cover bg-zinc-200 group-hover:scale-105 transition duration-700" />
               </div>
               <div className="p-6">
                 <h3 className="text-2xl font-black">{item.title}</h3>
@@ -445,6 +445,15 @@ export default function Home() {
           <a href="/reviews" className="bg-white border border-black/10 px-6 py-4 rounded-full font-black hover:bg-[#fdf3ea] hover:border-[#c8763a]/40 hover:shadow-lg transition duration-300">See all →</a>
         </div>
         <GoogleReviews />
+        {TASKRABBIT_URL && (
+          <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3 text-center">
+            <p className="font-bold text-zinc-600">Most of my 220+ five-star reviews are on TaskRabbit.</p>
+            <a href={TASKRABBIT_URL} target="_blank" rel="noopener noreferrer"
+              className="bg-white border border-[#c8763a]/50 px-6 py-3 rounded-full font-black text-[#9a5524] hover:bg-[#fdf3ea] hover:shadow-lg transition duration-300">
+              See reviews on TaskRabbit →
+            </a>
+          </div>
+        )}
       </section>
 
       {/* ─── WHY + AREA ─── */}
@@ -479,12 +488,12 @@ export default function Home() {
           <div className="max-w-2xl">
             <p className="text-[#9a5524] font-black uppercase tracking-widest text-sm">For businesses</p>
             <h3 className="mt-2 text-3xl md:text-4xl font-black tracking-tight leading-tight">Retail stores, offices &amp; property managers</h3>
-            <p className="mt-3 text-zinc-700 leading-relaxed">Store fixtures, lighting, doors and hardware, plumbing and small repairs. Work orders handled fast, before/after photo reports, invoices to your LLC. Insured, with a certificate of insurance on request.</p>
+            <p className="mt-3 text-zinc-700 leading-relaxed">Store fixtures, lighting, doors and hardware, plumbing and small repairs. Work orders handled fast, photo reports with receipts for every part, invoices to your LLC. Insured, with a certificate of insurance on request.</p>
           </div>
           <div className="flex flex-col sm:flex-row md:flex-col gap-3 shrink-0">
-            <a href="mailto:hello@handyyet.com?subject=Commercial%20work%20order" className={`${BTN_PRIMARY} px-7 py-4 rounded-full font-black text-center`}>Send a work order</a>
-            <a href="tel:+19498283959" className={`${BTN_OUTLINE} px-7 py-4 rounded-full font-black text-center`}>(949) 828-3959</a>
-          </div>
+            <a href="/property-managers" className={`${BTN_PRIMARY} px-7 py-4 rounded-full font-black text-center`}>Property manager program →</a>
+            <a href="mailto:hello@handyyet.com?subject=Commercial%20work%20order" className={`${BTN_OUTLINE} px-7 py-4 rounded-full font-black text-center`}>Send a work order</a>
+            </div>
         </div>
       </section>
 

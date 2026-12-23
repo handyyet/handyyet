@@ -4,9 +4,9 @@ import { useEffect, useRef, useState } from "react";
 // Hero photo collage: hover (laptop) or tap (phone) to wipe from AFTER to BEFORE.
 // While nobody has touched it, each photo briefly shows its "before" in turn as a hint.
 const TILES = [
-  { after: "/reel/story-fountain-after.jpg", before: "/reel/story-fountain-before.jpg", label: "Fountain resurfacing", alt: "backyard fountain pool", big: true },
-  { after: "/reel/story-mirror-after.jpg", before: "/reel/story-mirror-before.jpg", label: "LED mirror", alt: "bathroom vanity mirror" },
-  { after: "/reel/story-lights-after.jpg", before: "/reel/story-lights-before.jpg", label: "Recessed lights", alt: "living room ceiling lights" },
+  { after: "/jobs/tvslat-after.jpg", before: "/jobs/tvslat-before.jpg", label: "Slat wall + TV", alt: "living room slat accent wall with mounted TV", big: true },
+  { after: "/jobs/wardrobe-after.jpg", before: "/jobs/wardrobe-before.jpg", label: "Wardrobe build", alt: "built-in wardrobe wall", },
+  { after: "/jobs/toilet-after.jpg", before: "/jobs/toilet-before.jpg", label: "Toilet replacement", alt: "bathroom toilet" },
 ];
 
 export default function HeroBeforeAfter() {

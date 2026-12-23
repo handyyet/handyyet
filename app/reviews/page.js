@@ -1,6 +1,7 @@
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import CtaBand from "../components/CtaBand";
+import { TASKRABBIT_URL } from "../../lib/services";
 
 export const metadata = {
   title: "Reviews: 220+ Five-Star Jobs",
@@ -218,6 +219,12 @@ export default function ReviewsPage() {
             <InstagramIcon />
             Follow on Instagram
           </a>
+          {TASKRABBIT_URL && (
+            <a href={TASKRABBIT_URL} target="_blank" rel="noopener noreferrer"
+              className="flex items-center justify-center gap-3 bg-white border border-[#c8763a]/50 rounded-full px-8 py-4 font-black text-[#9a5524] hover:shadow-lg hover:-translate-y-0.5 transition">
+              ★ 200+ reviews on TaskRabbit
+            </a>
+          )}
         </div>
       </section>
 

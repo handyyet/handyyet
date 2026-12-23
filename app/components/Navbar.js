@@ -49,6 +49,7 @@ export default function Navbar() {
     { href: "/", label: "Home" },
     { href: "/services", label: "Services" },
     { href: "/work", label: "Work" },
+    { href: "/property-managers", label: "Property Managers" },
     { href: "/reviews", label: "Reviews" },
     { href: "/booking", label: "Booking" },
   ];
