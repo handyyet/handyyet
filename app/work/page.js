@@ -10,6 +10,8 @@ export const metadata = {
 };
 
 const projects = [
+  { img: "/images/work-store-track-light.jpg", title: "Storefront Track Light · Luxury Retail", text: "Window spotlight with a dangling cable rewired and the cord hidden along the ceiling." },
+  { img: "/images/work-store-track-light-close.jpg", title: "Hidden Cord · Store Window", text: "Loose cable tucked into a paintable channel so nothing hangs in the display." },
   { img: "/images/work-slat-wall-tv.jpg", title: "Slat Accent Wall + TV", text: "Wood slat accent wall across the living room, TV mounted on it with hidden wiring." },
   { img: "/images/work-vanity-round.jpg", title: "Hand Sink to Vanity · Office", text: "Commercial hand sink replaced with a vanity, vessel sink and gold faucet." },
   { img: "/images/work-vanity-arched.jpg", title: "Hand Sink to Vanity · Med Spa", text: "Stainless hand sink replaced with a black vanity and matte black faucet." },
