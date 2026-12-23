@@ -14,7 +14,7 @@ const PRIMARY =
 const OUTLINE = "bg-white border-2 border-[#c8763a] text-zinc-950 hover:shadow-lg transition";
 const WO_MAIL = "mailto:hello@handyyet.com?subject=Work%20order%20-%20%5Bproperty%20address%5D";
 
-const trust = ["Insured · COI on request", "W-9 on request", "City of Huntington Beach business license", "OSHA 10 certified", "220+ five-star reviews"];
+const trust = ["Active vendor on AppFolio & VIVE", "Insured · COI on request", "W-9 on request", "City of Huntington Beach business license", "OSHA 10 certified", "220+ five-star reviews"];
 
 const scope = [
   { t: "Make-ready & turnovers", d: "Punch lists between tenants: hardware, fixtures, caulk, small patches, blinds, bulbs, filters." },
@@ -28,47 +28,47 @@ const scope = [
 ];
 
 const steps = [
-  { n: "1", t: "Send the work order", d: "Email, text, or assign it in your portal. We already work through AppFolio work orders and ServiceChannel." },
+  { n: "1", t: "Send the work order", d: "Email, text, or assign it in your portal. We already take work orders through AppFolio and VIVE, plus ServiceChannel." },
   { n: "2", t: "We confirm scope & time", d: "We reply with a time window and coordinate access with the tenant or on-site contact." },
   { n: "3", t: "Work done, fully documented", d: "Before photos, photos of every part we install, after photos and a test where it applies." },
   { n: "4", t: "Report + invoice", d: "Photo report, store receipts and an itemized invoice the same day the work is finished." },
 ];
 
 const proof = [
-  { t: "Before", d: "The problem, photographed before we touch anything.", img: "/jobs/smoke-old.jpg" },
+  { t: "Before", d: "The problem, photographed before we touch anything.", img: "/jobs/alarm-old.jpg" },
   { t: "Materials", d: "The product box and model of every part we install.", img: "/jobs/parts-alarms-box.jpg" },
   { t: "Receipt", d: "The store receipt for every part, attached to the invoice.", receipt: true },
   { t: "After", d: "Finished work, tested, with the install date marked.", img: "/jobs/alarm-dated.jpg" },
 ];
 
 const report = [
-  { tag: "Before", img: "/jobs/stairs-before.jpg", cap: "Garage entry, no CO alarm" },
+  { tag: "Before", img: "/jobs/alarm-old.jpg", cap: "Expired hardwired smoke alarm" },
+  { tag: "Materials", img: "/jobs/parts-alarms-box.jpg", cap: "First Alert wired smoke alarms" },
   { tag: "Materials", img: "/jobs/parts-alarms.jpg", cap: "First Alert 2-in-1 smoke & CO, wired" },
-  { tag: "Installed", img: "/jobs/alarm-new.jpg", cap: "Hallway unit powered, tested" },
-  { tag: "Dated", img: "/jobs/co-label.jpg", cap: "Install date and replace-by written on unit" },
-  { tag: "After", img: "/jobs/stairs-after.jpg", cap: "CO alarm added at garage entry" },
-  { tag: "Tested", img: "/jobs/co-closeup.jpg", cap: "Self-test passed, display clear" },
+  { tag: "Installed", img: "/jobs/alarm-new.jpg", cap: "New unit powered, green light on" },
+  { tag: "Dated", img: "/jobs/alarm-dated.jpg", cap: "Install date written on every unit" },
 ];
 
 const pairs = [
-  { t: "Hose bib", b: "/jobs/hosebib-before.jpg", a: "/jobs/hosebib-after.jpg" },
-  { t: "Toilet", b: "/jobs/toilet-before.jpg", a: "/jobs/toilet-after.jpg" },
-  { t: "Window sill", b: "/jobs/sill-before.jpg", a: "/jobs/sill-after.jpg" },
-  { t: "Sensor faucet", b: "/jobs/sensor-before.jpg", a: "/jobs/sensor-after.jpg" },
+  { t: "Sensor faucet · office restroom", b: "/jobs/sensor-before.jpg", a: "/jobs/sensor-after.jpg" },
+  { t: "Roller shade · medical office", b: "/jobs/shade-before.jpg", a: "/jobs/shade-after.jpg" },
+  { t: "Reception pendant · med spa", b: "/jobs/reception-before.jpg", a: "/jobs/reception-after.jpg" },
+  { t: "Smoke alarm replacement · rental", b: "/jobs/smoke2-before.jpg", a: "/jobs/smoke2-after.jpg" },
+  { t: "CO alarm added · townhouse", b: "/jobs/stairs-before.jpg", a: "/jobs/stairs-after.jpg" },
+  { t: "Toilet replacement · rental", b: "/jobs/toilet-before.jpg", a: "/jobs/toilet-after.jpg" },
 ];
 
 const lines = [
-  { d: "Labor: replace 3 smoke alarms, add 1 CO alarm, test all units", q: "2.0 hr", r: "$90.00", a: "$180.00" },
-  { d: "First Alert 2-in-1 smoke & CO alarm, wired (2-pack) · receipt attached", q: "1", r: "$84.97", a: "$84.97" },
-  { d: "First Alert smoke alarm, wired · receipt attached", q: "1", r: "$29.98", a: "$29.98" },
-  { d: "Kidde 10-year CO alarm · receipt attached", q: "1", r: "$39.98", a: "$39.98" },
+  { d: "Labor: replace 7 hardwired alarms, test and date each unit", q: "3.0 hr", r: "$90.00", a: "$270.00" },
+  { d: "First Alert 2-in-1 smoke & CO alarm, wired (2-pack) · receipt attached", q: "2", r: "$84.97", a: "$169.94" },
+  { d: "First Alert smoke alarm, wired · receipt attached", q: "3", r: "$29.98", a: "$89.94" },
 ];
 
 const faq = [
   { q: "Do you send a certificate of insurance and a W-9?", a: "Yes. Ask and we send both, with your company listed as certificate holder." },
   { q: "How do you bill materials?", a: "Every part is a separate line on the invoice with the original store receipt attached, plus photos of the boxes so you can match model numbers." },
   { q: "What does it cost?", a: "$90/hr with a 1-hour minimum, plus materials per receipt. For larger punch lists we send a written estimate first." },
-  { q: "Can you work through our portal?", a: "Yes. We take work orders through AppFolio and ServiceChannel, or plain email and text if that is easier." },
+  { q: "Can you work through our portal?", a: "Yes. We already work as a vendor through AppFolio and VIVE, and take ServiceChannel work orders too. Plain email or text works as well." },
   { q: "Are you a licensed contractor?", a: "No. We take handyman-scope work. If a job needs a licensed contractor or a permit, we tell you up front instead of starting it." },
   { q: "Where do you work?", a: "All of Orange County, plus Long Beach and the South Bay (Torrance, Redondo, Manhattan Beach)." },
 ];
@@ -103,8 +103,8 @@ export default function PropertyManagersPage() {
           </div>
         </div>
         <div className="grid grid-cols-2 gap-3">
-          <div className="relative rounded-[28px] overflow-hidden border border-[#ead9c6]"><Tag>Before</Tag><img src="/jobs/hosebib-before.jpg" alt="Corroded leaking hose bib before replacement" className="w-full aspect-[3/4] object-cover" /></div>
-          <div className="relative rounded-[28px] overflow-hidden border border-[#ead9c6] mt-10"><Tag>After</Tag><img src="/jobs/hosebib-after.jpg" alt="New brass hose bib installed" className="w-full aspect-[3/4] object-cover" /></div>
+          <div className="relative rounded-[28px] overflow-hidden border border-[#ead9c6]"><Tag>Before</Tag><img src="/jobs/smoke2-before.jpg" alt="Old smoke alarm before replacement" className="w-full aspect-[3/4] object-cover" /></div>
+          <div className="relative rounded-[28px] overflow-hidden border border-[#ead9c6] mt-10"><Tag>After</Tag><img src="/jobs/smoke2-after.jpg" alt="New dated smoke alarm installed in the same spot" className="w-full aspect-[3/4] object-cover" /></div>
         </div>
       </section>
 
@@ -172,11 +172,10 @@ export default function PropertyManagersPage() {
                     <p className="text-center font-bold">HOME IMPROVEMENT STORE</p>
                     <p className="text-center text-zinc-400">SAMPLE RECEIPT</p>
                     <div className="border-t border-dashed border-zinc-300 my-2" />
-                    <p className="flex justify-between"><span>SMOKE/CO 2PK</span><span>84.97</span></p>
-                    <p className="flex justify-between"><span>SMOKE ALARM</span><span>29.98</span></p>
-                    <p className="flex justify-between"><span>CO ALARM 10YR</span><span>39.98</span></p>
+                    <p className="flex justify-between"><span>SMOKE/CO 2PK x2</span><span>169.94</span></p>
+                    <p className="flex justify-between"><span>SMOKE ALARM x3</span><span>89.94</span></p>
                     <div className="border-t border-dashed border-zinc-300 my-2" />
-                    <p className="flex justify-between font-bold"><span>SUBTOTAL</span><span>154.93</span></p>
+                    <p className="flex justify-between font-bold"><span>SUBTOTAL</span><span>259.88</span></p>
                   </div>
                 </div>
               ) : (
@@ -200,11 +199,11 @@ export default function PropertyManagersPage() {
             <div>
               <p className="text-xs font-black uppercase tracking-widest text-zinc-400">Photo report · Sample</p>
               <h3 className="text-2xl md:text-3xl font-black mt-1">Smoke &amp; CO alarm replacement</h3>
-              <p className="text-zinc-600 mt-1">Two-story townhouse · Orange County</p>
+              <p className="text-zinc-600 mt-1">Rental home · Orange County · one job, start to finish</p>
             </div>
             <dl className="grid grid-cols-2 gap-x-8 gap-y-1 text-sm">
               <dt className="text-zinc-400 font-bold">Work order</dt><dd className="font-black">WO-SAMPLE</dd>
-              <dt className="text-zinc-400 font-bold">Time on site</dt><dd className="font-black">2.0 hr</dd>
+              <dt className="text-zinc-400 font-bold">Time on site</dt><dd className="font-black">3.0 hr</dd>
               <dt className="text-zinc-400 font-bold">Status</dt><dd className="font-black text-emerald-700">Completed · tested</dd>
               <dt className="text-zinc-400 font-bold">Receipts</dt><dd className="font-black">Attached</dd>
             </dl>
@@ -216,10 +215,12 @@ export default function PropertyManagersPage() {
                 <figcaption className="mt-2 text-sm font-bold text-zinc-600">{r.cap}</figcaption>
               </figure>
             ))}
-          </div>
-          <div className="mt-6 rounded-2xl bg-[#f6efe6] p-5 text-zinc-700">
-            <p className="font-black text-zinc-950">Notes for the manager</p>
-            <p className="mt-1">Replaced 3 expired smoke alarms on existing wiring. Added a CO alarm at the garage entry. All units tested and dated. Next replacement due 12/2036.</p>
+            <div className="rounded-2xl bg-[#f6efe6] p-5 text-zinc-700 flex flex-col justify-center md:aspect-[4/5]">
+              <p className="text-xs font-black uppercase tracking-widest text-[#9a5524]">Notes for the manager</p>
+              <p className="mt-3 leading-relaxed">Replaced 7 expired hardwired alarms: 4 First Alert 2-in-1 smoke &amp; CO and 3 smoke alarms, on the existing wiring. Every unit tested and dated.</p>
+              <p className="mt-3 font-black text-zinc-950">Next replacement due 12/2036.</p>
+              <p className="mt-3 text-sm">Receipts and invoice attached.</p>
+            </div>
           </div>
         </div>
       </section>
@@ -261,10 +262,10 @@ export default function PropertyManagersPage() {
             </table>
           </div>
           <div className="mt-4 ml-auto max-w-xs text-sm space-y-1">
-            <p className="flex justify-between"><span className="text-zinc-500">Labor</span><span className="font-bold">$180.00</span></p>
-            <p className="flex justify-between"><span className="text-zinc-500">Materials</span><span className="font-bold">$154.93</span></p>
-            <p className="flex justify-between"><span className="text-zinc-500">Sales tax on materials (7.75%)</span><span className="font-bold">$12.01</span></p>
-            <p className="flex justify-between text-lg border-t border-[#ead9c6] pt-2"><span className="font-black">Total</span><span className="font-black">$346.94</span></p>
+            <p className="flex justify-between"><span className="text-zinc-500">Labor</span><span className="font-bold">$270.00</span></p>
+            <p className="flex justify-between"><span className="text-zinc-500">Materials</span><span className="font-bold">$259.88</span></p>
+            <p className="flex justify-between"><span className="text-zinc-500">Sales tax on materials (7.75%)</span><span className="font-bold">$20.14</span></p>
+            <p className="flex justify-between text-lg border-t border-[#ead9c6] pt-2"><span className="font-black">Total</span><span className="font-black">$550.02</span></p>
           </div>
           <p className="mt-6 text-xs text-zinc-400">Example amounts for illustration only. Real invoices list the exact parts used, with every store receipt and the photo report attached.</p>
         </div>

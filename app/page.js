@@ -404,7 +404,7 @@ export default function Home() {
           {[
             { img: "/jobs/sill-after.jpg", title: "Window Sill Rot Repair", text: "Repaired the rotted sill corner, then primed and painted it to match." },
             { img: "/jobs/hosebib-after.jpg", title: "Hose Bib Replacement", text: "Swapped a leaking, corroded outdoor spigot for a new brass hose bib." },
-            { img: "/jobs/stairs-after.jpg", title: "Smoke & CO Alarms", text: "Replaced expired alarms, added a CO alarm and dated every unit for the next inspection." },
+            { img: "/jobs/smoke2-after.jpg", title: "Smoke Alarm Replacement", text: "Swapped an expired smoke alarm for a new 10-year unit and dated it for the next inspection." },
             { img: "/jobs/reception-after.jpg", title: "Office Lighting", text: "Ring pendant and accent lighting installed over a med spa reception desk." },
             { img: "/jobs/ro-after.jpg", title: "Filtered Water Faucet", text: "Replaced a worn drinking-water faucet on a marble countertop." },
             { img: "/jobs/wall-after.jpg", title: "Drywall & Baseboard Repair", text: "Fixed cracked drywall under a window and painted it to match." },
