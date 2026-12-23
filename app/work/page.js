@@ -26,7 +26,6 @@ const projects = [
   { img: "/images/work-accent-spotlight.jpg", title: "Accent Spotlight · Office", text: "Ceiling spotlight added to light a display tree in the waiting area." },
   { img: "/images/work-hardwired-alarms.jpg", title: "Hardwired Smoke & CO Alarms", text: "Expired hardwired alarms replaced with First Alert 2-in-1 units, each dated." },
   { img: "/images/work-smoke-alarm.jpg", title: "Smoke Alarm Replacement", text: "Expired alarm swapped for a new 10-year unit in the same spot." },
-  { img: "/images/work-ceiling-smoke-alarm.jpg", title: "Ceiling Smoke Alarm", text: "Old ceiling alarm replaced with a new sealed-battery unit." },
   { img: "/images/work-co-alarm.jpg", title: "CO Alarm at Garage Entry", text: "Carbon monoxide alarm added by the garage door and tested." },
   { img: "/images/work-garage-remote.jpg", title: "Garage Remote Programming", text: "New universal remote programmed to the garage door opener." },
   { img: "/images/work-door-sweep.jpg", title: "Door Sweep · Entry Doors", text: "Light gap under the double entry doors sealed with new sweeps." },
