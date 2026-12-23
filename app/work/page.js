@@ -9,37 +9,32 @@ export const metadata = {
   description: "Recent handyman work completed by HandyYet in Orange County: recessed lighting, LED mirrors, sink and flooring, fountain resurfacing, landscape lighting, ceiling fans, smart locks, TV mounting, plumbing, appliance and drywall repairs.",
 };
 
-const latest = [
-  { t: "Slat Accent Wall + TV", d: "Wood slat wall across the living room, TV mounted with hidden wiring.", b: "/jobs/tvslat-before.jpg", a: "/jobs/tvslat-after.jpg" },
-  { t: "Built-In Wardrobe Wall", d: "Full wall of wardrobes assembled, leveled and anchored to the wall.", b: "/jobs/wardrobe-before.jpg", a: "/jobs/wardrobe-after.jpg" },
-  { t: "Toilet Replacement", d: "Old toilet out, new Kohler in with a fresh wax seal and supply line.", b: "/jobs/toilet-before.jpg", a: "/jobs/toilet-after.jpg" },
-  { t: "TV Mount + Soundbar", d: "Mount layout marked, TV and soundbar hung level over the console.", b: "/jobs/tv-before.jpg", a: "/jobs/tv-after.jpg" },
-  { t: "Sensor Faucet Repair · Office", d: "Out-of-order sensor faucet in an office restroom brought back to work.", b: "/jobs/sensor-before.jpg", a: "/jobs/sensor-after.jpg" },
-  { t: "Roller Shade · Medical Office", d: "Old vertical blinds replaced with a full-width roller shade.", b: "/jobs/shade-before.jpg", a: "/jobs/shade-after.jpg" },
-  { t: "Reception Pendant · Med Spa", d: "Ring pendant hung in the ceiling recess over the reception desk.", b: "/jobs/reception-before.jpg", a: "/jobs/reception-after.jpg" },
-  { t: "Accent Spotlight · Office", d: "Ceiling spotlight added to light a display tree in the waiting area.", b: "/jobs/spot-before.jpg", a: "/jobs/spot-after.jpg" },
-  { t: "Smoke Alarm Replacement", d: "Expired alarm swapped for a new 10-year unit in the same spot, dated.", b: "/jobs/smoke2-before.jpg", a: "/jobs/smoke2-after.jpg" },
-  { t: "Ceiling Smoke Alarm", d: "Old ceiling alarm replaced with a new sealed-battery unit.", b: "/jobs/smoke-old.jpg", a: "/jobs/smoke-new.jpg" },
-  { t: "Hardwired Smoke & CO Alarms", d: "Expired hardwired alarms replaced with First Alert 2-in-1 units, dated.", b: "/jobs/alarm-old.jpg", a: "/jobs/alarm-dated.jpg" },
-  { t: "CO Alarm at Garage Entry", d: "Carbon monoxide alarm added by the garage door and tested.", b: "/jobs/stairs-before.jpg", a: "/jobs/stairs-after.jpg" },
-  { t: "Hose Bib Replacement", d: "Leaking, corroded spigot replaced with a new brass hose bib.", b: "/jobs/hosebib-before.jpg", a: "/jobs/hosebib-after.jpg" },
-  { t: "Window Sill Rot Repair", d: "Rotted sill corner repaired, primed and painted to match.", b: "/jobs/sill-before.jpg", a: "/jobs/sill-after.jpg" },
-  { t: "Drywall Repair Under Window", d: "Cracked drywall and baseboard fixed and painted to match.", b: "/jobs/wall-before.jpg", a: "/jobs/wall-after.jpg" },
-  { t: "Filtered Water Faucet", d: "Worn drinking-water faucet replaced on a marble countertop.", b: "/jobs/ro-before.jpg", a: "/jobs/ro-after.jpg" },
-  { t: "Sink Drain & P-Trap", d: "Leaking patched drain rebuilt with a new P-trap and tailpiece.", b: "/jobs/drain-before.jpg", a: "/jobs/drain-after.jpg" },
-  { t: "Disposal Air Switch", d: "Hole cut in the quartz top and an air switch installed for the disposal.", b: "/jobs/dispenser-drill.jpg", a: "/jobs/dispenser-after.jpg", labels: ["During", "After"] },
-];
-
-const singles = [
-  { img: "/jobs/mirror-round.jpg", t: "Round Mirror · Office Restroom", d: "Gold-frame round mirror hung level over a new vanity." },
-  { img: "/jobs/mirror-arch-vanity.jpg", t: "Arched Mirror + Vanity", d: "Arched mirror and black vanity installed in an office restroom." },
-  { img: "/jobs/mirror-arch.jpg", t: "Arched Mirror · Hand Sink", d: "Black arched mirror mounted over a commercial hand sink." },
-  { img: "/jobs/handsink.jpg", t: "Commercial Hand Sink", d: "Wall-mount stainless hand sink installed with trap cover." },
-  { img: "/jobs/vanity-after.jpg", t: "Floating Vanity Install", d: "Wall-hung vanity with widespread faucet, leveled and plumbed." },
-  { img: "/jobs/reception-slats.jpg", t: "Ceiling Wood Slats + Lights", d: "Wood slat ceiling feature with recessed lighting at reception." },
-];
-
 const projects = [
+  { img: "/images/work-slat-wall-tv.jpg", title: "Slat Accent Wall + TV", text: "Wood slat accent wall across the living room, TV mounted on it with hidden wiring." },
+  { img: "/images/work-vanity-round.jpg", title: "Hand Sink to Vanity · Office", text: "Commercial hand sink replaced with a vanity, vessel sink and gold faucet." },
+  { img: "/images/work-vanity-arched.jpg", title: "Hand Sink to Vanity · Med Spa", text: "Stainless hand sink replaced with a black vanity and matte black faucet." },
+  { img: "/images/work-vanity-black.jpg", title: "Hand Sink to Floating Vanity", text: "Wall-mount hand sink swapped for a floating vanity with widespread faucet." },
+  { img: "/images/work-wardrobe-wall.jpg", title: "Wardrobe Wall Assembly", text: "A full wall of wardrobes assembled, leveled and anchored to the wall." },
+  { img: "/images/work-toilet-kohler.jpg", title: "Toilet Replacement", text: "Old toilet out, new Kohler in with a fresh wax seal and supply line." },
+  { img: "/images/work-tv-soundbar.jpg", title: "TV + Soundbar Mount", text: "Mount positions marked, TV and soundbar hung level over the console." },
+  { img: "/images/work-tv-cord-cover.jpg", title: "TV Mount + Cord Cover", text: "TV and soundbar mounted, wires run down a paintable cord cover." },
+  { img: "/images/work-sensor-faucet.jpg", title: "Sensor Faucet · Office", text: "Out-of-order sensor faucet in an office restroom brought back to work." },
+  { img: "/images/work-roller-shade.jpg", title: "Roller Shade · Medical Office", text: "Old vertical blinds replaced with a full-width roller shade." },
+  { img: "/images/work-reception-pendant.jpg", title: "Reception Pendant · Med Spa", text: "Ring pendant hung in the ceiling recess over the reception desk." },
+  { img: "/images/work-accent-spotlight.jpg", title: "Accent Spotlight · Office", text: "Ceiling spotlight added to light a display tree in the waiting area." },
+  { img: "/images/work-hardwired-alarms.jpg", title: "Hardwired Smoke & CO Alarms", text: "Expired hardwired alarms replaced with First Alert 2-in-1 units, each dated." },
+  { img: "/images/work-smoke-alarm.jpg", title: "Smoke Alarm Replacement", text: "Expired alarm swapped for a new 10-year unit in the same spot." },
+  { img: "/images/work-ceiling-smoke-alarm.jpg", title: "Ceiling Smoke Alarm", text: "Old ceiling alarm replaced with a new sealed-battery unit." },
+  { img: "/images/work-co-alarm.jpg", title: "CO Alarm at Garage Entry", text: "Carbon monoxide alarm added by the garage door and tested." },
+  { img: "/images/work-garage-remote.jpg", title: "Garage Remote Programming", text: "New universal remote programmed to the garage door opener." },
+  { img: "/images/work-door-sweep.jpg", title: "Door Sweep · Entry Doors", text: "Light gap under the double entry doors sealed with new sweeps." },
+  { img: "/images/work-hose-bib.jpg", title: "Hose Bib Replacement", text: "Leaking, corroded spigot replaced with a new brass hose bib." },
+  { img: "/images/work-window-sill.jpg", title: "Window Sill Rot Repair", text: "Rotted sill corner repaired, primed and painted to match." },
+  { img: "/images/work-drywall-window.jpg", title: "Drywall Repair Under Window", text: "Cracked drywall and baseboard fixed and painted to match." },
+  { img: "/images/work-ro-faucet.jpg", title: "Filtered Water Faucet", text: "Worn drinking-water faucet replaced on a marble countertop." },
+  { img: "/images/work-sink-drain.jpg", title: "Sink Drain & P-Trap", text: "Leaking patched drain rebuilt with a new P-trap and tailpiece." },
+  { img: "/images/work-drain-clog.jpg", title: "Bathroom Sink Clog", text: "Pop-up stopper pulled and the hair clog cleared." },
+  { img: "/images/work-air-switch.jpg", title: "Disposal Air Switch", text: "Hole cut in the quartz top and an air switch installed for the disposal." },
   { img: "/images/work-undermount-sink.jpg", title: "Bathroom Sink Replacement", text: "Replaced a cracked undermount sink under a marble vanity top, resealed and reconnected the drain." },
   { img: "/images/work-led-mirror.jpg", title: "LED Backlit Mirror Install", text: "Removed the old 4-bulb vanity light and framed mirror, then mounted and wired a large LED backlit mirror." },
   { img: "/images/work-recessed-lights.jpg", title: "Recessed Lighting Install", text: "Replaced old ceiling fixtures with slim LED recessed lights across the living room and kitchen." },
@@ -80,36 +75,7 @@ export default function WorkPage() {
       <section className="max-w-7xl mx-auto px-5 pt-36 pb-20">
         <p className="text-orange-500 font-black uppercase tracking-widest">Work</p>
         <h1 className="text-6xl md:text-8xl font-black tracking-tight leading-[0.9] mt-4">Before. After. Done.</h1>
-        <h2 className="text-3xl md:text-5xl font-black tracking-tight mt-14">Latest jobs</h2>
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5 mt-6">
-          {latest.map((p) => (
-            <div key={p.t} className="bg-white rounded-[32px] overflow-hidden border border-black/10 shadow-sm p-3">
-              <div className="grid grid-cols-2 gap-2">
-                {[[p.labels?.[0] || "Before", p.b], [p.labels?.[1] || "After", p.a]].map(([l, src]) => (
-                  <div key={l} className="relative rounded-[22px] overflow-hidden">
-                    <span className="absolute top-2.5 left-2.5 bg-white/95 text-zinc-950 text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-full shadow">{l}</span>
-                    <img src={src} alt={`${p.t} ${l.toLowerCase()}`} loading="lazy" className="w-full aspect-[3/4] object-cover bg-zinc-200" />
-                  </div>
-                ))}
-              </div>
-              <div className="px-3 pt-4 pb-3">
-                <h3 className="text-xl font-black">{p.t}</h3>
-                <p className="mt-1 text-zinc-600 text-sm">{p.d}</p>
-              </div>
-            </div>
-          ))}
-          {singles.map((p) => (
-            <div key={p.t} className="bg-white rounded-[32px] overflow-hidden border border-black/10 shadow-sm">
-              <img src={p.img} alt={p.t} loading="lazy" className="w-full aspect-[4/3] object-cover bg-zinc-200" />
-              <div className="p-6">
-                <h3 className="text-xl font-black">{p.t}</h3>
-                <p className="mt-1 text-zinc-600 text-sm">{p.d}</p>
-              </div>
-            </div>
-          ))}
-        </div>
-        <h2 className="text-3xl md:text-5xl font-black tracking-tight mt-20">More projects</h2>
-        <div className="grid md:grid-cols-3 gap-5 mt-6">
+        <div className="grid md:grid-cols-3 gap-5 mt-14">
           {projects.map((project) => (
             <div key={project.title} className="bg-white rounded-[32px] overflow-hidden border border-black/10 shadow-sm">
               <img

@@ -21,7 +21,7 @@ const scope = [
   { t: "Smoke & CO alarms", d: "Replace expired units, add CO alarms where required, test each one and write the install date on it." },
   { t: "Plumbing fixtures", d: "Faucets, toilets, fill valves, drains and P-traps, hose bibs, disposals, supply lines." },
   { t: "Light electrical", d: "Light fixtures, ceiling fans, switches and outlets swapped like-for-like, GFCI replacement." },
-  { t: "Doors, locks & hardware", d: "Sticking doors, thresholds and sweeps, closers, deadbolts, rekey-ready lock swaps." },
+  { t: "Doors, locks & hardware", d: "Sticking doors, thresholds and sweeps, closers, deadbolts, gate and garage remotes." },
   { t: "Walls & finishes", d: "Small drywall patches, touch-up paint, baseboards, window sill and trim repair." },
   { t: "Appliances", d: "Ice makers, washer drains, fridge water valves, dishwasher and disposal swaps." },
   { t: "Retail & offices", d: "Store and office work orders: fixtures, mirrors, shades, mounting, hand sinks, doors." },
@@ -53,9 +53,11 @@ const pairs = [
   { t: "Sensor faucet · office restroom", b: "/jobs/sensor-before.jpg", a: "/jobs/sensor-after.jpg" },
   { t: "Roller shade · medical office", b: "/jobs/shade-before.jpg", a: "/jobs/shade-after.jpg" },
   { t: "Reception pendant · med spa", b: "/jobs/reception-before.jpg", a: "/jobs/reception-after.jpg" },
-  { t: "Smoke alarm replacement · rental", b: "/jobs/smoke2-before.jpg", a: "/jobs/smoke2-after.jpg" },
   { t: "CO alarm added · townhouse", b: "/jobs/stairs-before.jpg", a: "/jobs/stairs-after.jpg" },
+  { t: "Hand sink to vanity · office", b: "/jobs/sinkA-before.jpg", a: "/jobs/sinkA-after.jpg" },
+  { t: "Garage remote programmed", b: "/jobs/garage-opener.jpg", a: "/jobs/garage-remote.jpg", l: ["Opener", "New remote"] },
   { t: "Toilet replacement · rental", b: "/jobs/toilet-before.jpg", a: "/jobs/toilet-after.jpg" },
+  { t: "Door sweep · entry doors", b: "/jobs/door-before.jpg", a: "/jobs/door-after.jpg" },
 ];
 
 const lines = [
@@ -130,7 +132,7 @@ export default function PropertyManagersPage() {
             <h2 className="text-4xl md:text-6xl font-black tracking-tight mt-3 leading-[0.95]">We show up with the whole shop.</h2>
             <p className="mt-5 text-lg text-zinc-700 max-w-xl leading-relaxed">Store managers don&apos;t have time for a second trip. We roll in with a full cordless kit, saws, drills, a wet/dry vac for cleanup and backups of the hardware the job needs, so the work order is closed in one visit.</p>
             <ul className="mt-6 grid sm:grid-cols-2 gap-3 font-bold text-zinc-800">
-              {["Full Milwaukee cordless kit", "Miter saw & cutting tools on site", "Wet/dry vac, we leave it clean", "Spare fasteners, anchors & hardware", "Clean, quiet work around customers", "Photo report for district managers"].map((t) => (
+              {["Full Milwaukee cordless kit", "Miter saw & cutting tools on site", "Wet/dry vac, we leave it clean", "Spare fasteners, anchors & hardware", "Gate & garage remotes programmed", "Photo report for district managers"].map((t) => (
                 <li key={t} className="flex gap-2"><span className="text-[#b4662f]">✓</span>{t}</li>
               ))}
             </ul>
@@ -279,8 +281,8 @@ export default function PropertyManagersPage() {
           {pairs.map((p) => (
             <div key={p.t} className="bg-white rounded-[28px] border border-[#ead9c6] p-4">
               <div className="grid grid-cols-2 gap-3">
-                <div className="relative rounded-2xl overflow-hidden"><Tag>Before</Tag><img src={p.b} alt={`${p.t} before`} loading="lazy" className="w-full aspect-[3/4] object-cover" /></div>
-                <div className="relative rounded-2xl overflow-hidden"><Tag>After</Tag><img src={p.a} alt={`${p.t} after`} loading="lazy" className="w-full aspect-[3/4] object-cover" /></div>
+                <div className="relative rounded-2xl overflow-hidden"><Tag>{p.l?.[0] || "Before"}</Tag><img src={p.b} alt={`${p.t} before`} loading="lazy" className="w-full aspect-[3/4] object-cover" /></div>
+                <div className="relative rounded-2xl overflow-hidden"><Tag>{p.l?.[1] || "After"}</Tag><img src={p.a} alt={`${p.t} after`} loading="lazy" className="w-full aspect-[3/4] object-cover" /></div>
               </div>
               <h3 className="mt-4 text-xl font-black px-1">{p.t}</h3>
             </div>

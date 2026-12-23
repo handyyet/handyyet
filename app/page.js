@@ -402,18 +402,18 @@ export default function Home() {
         </div>
         <div className="grid md:grid-cols-3 gap-5">
           {[
-            { img: "/jobs/sill-after.jpg", title: "Window Sill Rot Repair", text: "Repaired the rotted sill corner, then primed and painted it to match." },
-            { img: "/jobs/hosebib-after.jpg", title: "Hose Bib Replacement", text: "Swapped a leaking, corroded outdoor spigot for a new brass hose bib." },
-            { img: "/jobs/smoke2-after.jpg", title: "Smoke Alarm Replacement", text: "Swapped an expired smoke alarm for a new 10-year unit and dated it for the next inspection." },
-            { img: "/jobs/reception-after.jpg", title: "Office Lighting", text: "Ring pendant and accent lighting installed over a med spa reception desk." },
-            { img: "/jobs/ro-after.jpg", title: "Filtered Water Faucet", text: "Replaced a worn drinking-water faucet on a marble countertop." },
-            { img: "/jobs/wall-after.jpg", title: "Drywall & Baseboard Repair", text: "Fixed cracked drywall under a window and painted it to match." },
+            { img: "/images/work-vanity-arched.jpg", title: "Vanity Install · Med Spa", text: "Stainless hand sink replaced with a black vanity and matte black faucet." },
+            { img: "/images/work-vanity-round.jpg", title: "Hand Sink to Vanity", text: "Office hand sink replaced with a vanity, vessel sink and gold faucet." },
+            { img: "/images/work-tv-cord-cover.jpg", title: "TV Mount + Cord Cover", text: "TV and soundbar mounted, wires run down a paintable cord cover." },
+            { img: "/images/work-reception-pendant.jpg", title: "Reception Pendant", text: "Ring pendant hung in the ceiling recess over a med spa reception desk." },
+            { img: "/images/work-smoke-alarm.jpg", title: "Smoke Alarm Replacement", text: "Expired alarm swapped for a new 10-year unit in the same spot and dated." },
+            { img: "/images/work-hose-bib.jpg", title: "Hose Bib Replacement", text: "Leaking, corroded spigot replaced with a new brass hose bib." },
           ].map((item, i) => (
             <div key={item.img} data-reveal data-scale style={{ transitionDelay: `${i * 80}ms` }}
               className="bg-white rounded-[32px] overflow-hidden border border-[#ead9c6] shadow-sm hover:shadow-2xl hover:-translate-y-2 transition duration-500 h-full group">
               <div className="overflow-hidden">
                 <img src={item.img} alt={item.title} loading="lazy"
-                  className="w-full aspect-[4/5] object-cover bg-zinc-200 group-hover:scale-105 transition duration-700" />
+                  className="w-full aspect-[1360/1010] object-cover bg-zinc-200 group-hover:scale-105 transition duration-700" />
               </div>
               <div className="p-6">
                 <h3 className="text-2xl font-black">{item.title}</h3>
