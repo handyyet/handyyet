@@ -24,7 +24,7 @@ const scope = [
   { t: "Doors, locks & hardware", d: "Sticking doors, thresholds and sweeps, closers, deadbolts, rekey-ready lock swaps." },
   { t: "Walls & finishes", d: "Small drywall patches, touch-up paint, baseboards, window sill and trim repair." },
   { t: "Appliances", d: "Ice makers, washer drains, fridge water valves, dishwasher and disposal swaps." },
-  { t: "Commercial spaces", d: "Retail and office work orders: mirrors, shades, fixtures, mounting, hand sinks." },
+  { t: "Retail & offices", d: "Store and office work orders: fixtures, mirrors, shades, mounting, hand sinks, doors." },
 ];
 
 const steps = [
@@ -119,6 +119,27 @@ export default function PropertyManagersPage() {
               <p className="mt-2 text-zinc-600 leading-relaxed">{s.d}</p>
             </div>
           ))}
+        </div>
+      </section>
+
+      {/* Fully equipped — retail & commercial */}
+      <section className="max-w-7xl mx-auto px-5 py-16">
+        <div className="relative rounded-[36px] bg-gradient-to-br from-[#efe3d4] to-[#f8efe4] overflow-hidden grid md:grid-cols-[1.2fr_1fr] items-center">
+          <div className="p-8 md:p-14 relative z-10">
+            <p className="text-[#9a5524] font-black uppercase tracking-widest">Retail, offices &amp; commercial</p>
+            <h2 className="text-4xl md:text-6xl font-black tracking-tight mt-3 leading-[0.95]">We show up with the whole shop.</h2>
+            <p className="mt-5 text-lg text-zinc-700 max-w-xl leading-relaxed">Store managers don&apos;t have time for a second trip. We roll in with a full cordless kit, saws, drills, a wet/dry vac for cleanup and backups of the hardware the job needs, so the work order is closed in one visit.</p>
+            <ul className="mt-6 grid sm:grid-cols-2 gap-3 font-bold text-zinc-800">
+              {["Full Milwaukee cordless kit", "Miter saw & cutting tools on site", "Wet/dry vac, we leave it clean", "Spare fasteners, anchors & hardware", "Clean, quiet work around customers", "Photo report for district managers"].map((t) => (
+                <li key={t} className="flex gap-2"><span className="text-[#b4662f]">✓</span>{t}</li>
+              ))}
+            </ul>
+            <a href={WO_MAIL} className={`${PRIMARY} mt-8 inline-block px-8 py-4 rounded-full font-black text-lg`}>Send a store work order</a>
+          </div>
+          <div className="relative h-full min-h-[360px] flex items-end justify-center pt-8">
+            <div className="absolute bottom-6 left-1/2 -translate-x-1/2 w-[70%] h-10 rounded-[100%] bg-black/15 blur-xl" />
+            <img src="/jobs/tools-stack.webp" alt="HandyYet Milwaukee Packout tool stack and miter saw" loading="lazy" className="relative w-[62%] md:w-[72%] max-w-[380px] drop-shadow-[0_25px_35px_rgba(0,0,0,0.25)]" />
+          </div>
         </div>
       </section>
 

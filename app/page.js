@@ -484,11 +484,12 @@ export default function Home() {
             ))}
           </div>
         </div>
-        <div data-reveal className="lg:col-span-2 bg-[#efe3d4]/70 rounded-[28px] p-7 md:p-10 flex flex-col md:flex-row gap-6 md:items-center md:justify-between">
+        <div data-reveal className="lg:col-span-2 bg-gradient-to-br from-[#efe3d4] to-[#f8efe4] rounded-[28px] p-7 md:p-10 flex flex-col md:flex-row gap-6 md:items-center md:justify-between relative overflow-hidden">
+          <img src="/jobs/tools-stack.webp" alt="HandyYet tool stack" loading="lazy" className="hidden md:block w-36 lg:w-44 shrink-0 self-end -mb-10 drop-shadow-[0_20px_30px_rgba(0,0,0,0.25)]" />
           <div className="max-w-2xl">
             <p className="text-[#9a5524] font-black uppercase tracking-widest text-sm">For businesses</p>
             <h3 className="mt-2 text-3xl md:text-4xl font-black tracking-tight leading-tight">Retail stores, offices &amp; property managers</h3>
-            <p className="mt-3 text-zinc-700 leading-relaxed">Store fixtures, lighting, doors and hardware, plumbing and small repairs. Work orders handled fast, photo reports with receipts for every part, invoices to your LLC. Insured, with a certificate of insurance on request.</p>
+            <p className="mt-3 text-zinc-700 leading-relaxed">We show up with the whole shop, so store and office work orders get closed in one visit. Fixtures, lighting, doors and hardware, plumbing and small repairs. Photo reports with receipts for every part, invoices to your LLC. Insured, with a certificate of insurance on request.</p>
           </div>
           <div className="flex flex-col sm:flex-row md:flex-col gap-3 shrink-0">
             <a href="/property-managers" className={`${BTN_PRIMARY} px-7 py-4 rounded-full font-black text-center`}>Property manager program →</a>
